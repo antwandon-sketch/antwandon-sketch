@@ -44,4 +44,4 @@ An MCP server that checks electrical permit status and inspection history on Lea
 
 Every project above pairs a working system with a real eval: hand-labeled datasets, live-call success rates, adversarial demos, or hard architectural guarantees — not just a demo that runs once. The bugs are logged, not hidden, and the scope limits are stated directly rather than implied.
 
-**More detail**: [resume (PDF)](#) · [LinkedIn](#)
+**More detail**: [resume (PDF)](./Anthony_Letson_AI_Engineer_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/anthony-letson-a96241295/)
